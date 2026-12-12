@@ -1,0 +1,9 @@
+docling==2.158.0
+fastapi==0.115.8
+pydantic==2.14.4
+pydantic-settings==2.14.0
+python-multipart==0.0.20
+qdrant-client==1.20.1
+sentence-transformers==6.3.0
+transformers==5.27.1
+uvicorn[standard]==0.34.0
